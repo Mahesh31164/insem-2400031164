@@ -1,0 +1,44 @@
+/* Styles for SortableTable component */
+.table-container {
+  padding: 1.5rem;
+}
+
+.sortable-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #1b65d3; /* gray-300 */
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(241, 5, 5, 0.06);
+}
+
+.sortable-table thead tr {
+  background: #dfe742; /* gray-100 */
+}
+
+.sortable-table th,
+.sortable-table td {
+  padding: 12px 14px;
+  border: 1px solid #5a8bef; /* light border */
+  text-align: left;
+}
+
+.sortable-table th.clickable {
+  cursor: pointer;
+}
+
+.sortable-table tbody tr.row-even {
+  background: #ecebec;
+}
+
+.sortable-table tbody tr.row-odd {
+  background: #fafafa; /* gray-50 */
+}
+
+.sortable-table tbody tr:hover {
+  background: #eff6ff; /* blue-50 */
+}
+
+.sortable-table th .sort-indicator {
+  margin-left: 6px;
+}
